@@ -12,7 +12,17 @@ Practical checklists and a music-timing calculator for evaluating media-processi
 
 Keep an original copy, record the operation and settings, inspect the actual output, and distinguish a limited preview from a full-result review. Use only media you have the right to process. Cloud-processing permission is separate from permission to possess or view a file.
 
-The product summaries were checked against their public homepages on 2026-10-23. Limits and pricing change: consult the linked official website before choosing a service. These resources contain no production source, customer media, credentials or private operational data. The executable software is a JSON review-record validator and CLI based on the bookkeeping function below; no media scanner, model or sample media is distributed here.
+The five product summaries above were checked against their public homepages on 2026-10-23. Limits and pricing change: consult the linked official website before choosing a service. These resources contain no production source, customer media, credentials or private operational data. The original executable software is a JSON review-record validator and CLI based on the bookkeeping function below; no media scanner, model or sample media is distributed here.
+
+## Timing worksheets
+
+These five worksheets use synthetic measurements. The product descriptions were checked on 2026-12-27. Each example runs locally using only Node.js. Run `node --test workflows/timing-checks.test.mjs` to check the calculations.
+
+- [Align two tracks using distant landmarks](workflows/mashup-alignment.md)
+- [Compare GIF holds across a loop](workflows/gif-motion.md)
+- [Budget a tempo change and effect tail](workflows/tempo-and-tail.md)
+- [Audit gaps and overlapping lyric cues](workflows/lyric-transcription.md)
+- [Check highlight timing frame by frame](workflows/lyric-video-sync.md)
 
 ## Recording a review
 
